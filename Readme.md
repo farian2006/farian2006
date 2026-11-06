@@ -38,9 +38,14 @@
   <img src="https://skillicons.dev/icons?i=js,py,java,html,css" alt="Languages" />
 </p>
 
-### ⚛️ Frameworks & Web Tech
+### ⚛️ Frontend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs" alt="Frontend" />
+</p>
+
+### 🖥️ Backend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,mongodb" alt="Backend" />
 </p>
 
 ### 🛠️ Tools, Platforms & Design
