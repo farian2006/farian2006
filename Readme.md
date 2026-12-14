@@ -64,8 +64,8 @@
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=farian2006&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" height="165" />
-  <a href="https://github.com/farian2006/fit-log-app" target="_blank">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=farian2006&repo=fit-log-app&theme=radical" alt="Featured: Fit Log App" height="165" />
+  <a href="https://github.com/farian2006/mentorlagbe-client.git" target="_blank">
+    <img src="https://github-readme-stats.shion.dev/api/pin/?username=farian2006&repo=mentorlagbe-client&theme=radical" alt="Featured: MentorLagbe App" height="165" />
   </a>
 </p>
 
